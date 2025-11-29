@@ -1,4 +1,4 @@
-TODO_plugin_name:
-  plugin_name_enabled:
+discourse_engagement_activity_report:
+  discourse_engagement_activity_report_enabled:
     default: false
     client: true

@@ -1,4 +1,4 @@
-# **Plugin Name** Plugin
+# **Discourse Engagement Activity Report** Plugin
 
 **Plugin Summary**
 

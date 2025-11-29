@@ -3,7 +3,7 @@ en:
     admin:
       site_settings:
         categories:
-          TODO_plugin_name: "Plugin Name"
+          discourse_engagement_activity_report: "Discourse Engagement Activity Report"
   js:
-    discourse_plugin_name:
+    discourse_engagement_activity_report:
       placeholder: placeholder
