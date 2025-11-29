@@ -1,1 +1,8 @@
 en:
+  site_settings:
+    discourse_engagement_activity_report_enabled: "Enable the Engagement Activity report"
+
+  reports:
+    engagement_activity:
+      title: "Engagement Activity"
+      description: "Displays daily engagement combining unique engaged users (likes and posts) with poll votes for a complete view of community activity."

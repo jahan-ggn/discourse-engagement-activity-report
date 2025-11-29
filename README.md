@@ -1,5 +1,5 @@
-# **Discourse Engagement Activity Report** Plugin
+# Discourse Engagement Activity Report Plugin
 
 **Plugin Summary**
 
-For more information, please see: **url to meta topic**
+This plugin adds a new admin report that combines Daily Engaged Users (likes + posts) with Poll Votes to give a clearer picture of overall community engagement.

@@ -1,4 +1,4 @@
 discourse_engagement_activity_report:
   discourse_engagement_activity_report_enabled:
-    default: false
+    default: true
     client: true

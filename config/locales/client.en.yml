@@ -6,4 +6,5 @@ en:
           discourse_engagement_activity_report: "Discourse Engagement Activity Report"
   js:
     discourse_engagement_activity_report:
-      placeholder: placeholder
+      title: "Discourse Engagement Activity Report"
+      admin_navigation: "Discourse Engagement Activity Report"

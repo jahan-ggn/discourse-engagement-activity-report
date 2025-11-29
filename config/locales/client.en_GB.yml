@@ -1,0 +1,10 @@
+en_GB:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          discourse_engagement_activity_report: "Discourse Engagement Activity Report"
+  js:
+    discourse_engagement_activity_report:
+      title: "Discourse Engagement Activity Report"
+      admin_navigation: "Discourse Engagement Activity Report"
